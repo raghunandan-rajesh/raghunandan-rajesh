@@ -5,17 +5,15 @@
 ### 🔬 Interests
 - Quantum Computing
 - Robotics and Embedded Systems
-- Computational Physics
+- Computational Physics and Data Science
 
 ### 💻 Technical Skills
 - **Languages:** Python, C++
-- **Tools:** Git, GitHub, Arduino
 - **Quantum Computing:** Qiskit, basic quantum circuits
 
 ### 🌱 Currently Learning
 - Quantum algorithms and applications
-- Object-oriented programming in C++
 - Robotics and embedded systems
 
 ### 🔗 Connect
-- LinkedIn: [Add your LinkedIn URL]
+- LinkedIn: [LinkedIn Profile](https://www.linkedin.com/in/raghunandan-r-793b42454/)
