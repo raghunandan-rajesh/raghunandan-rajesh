@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Raghunandan 👋
 
-<!--
-**raghunandan-rajesh/raghunandan-rajesh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 First-year Engineering Physics undergraduate at IIT Indore.
 
-Here are some ideas to get you started:
+### 🔬 Interests
+- Quantum Computing
+- Robotics and Embedded Systems
+- Computational Physics
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💻 Technical Skills
+- **Languages:** Python, C++
+- **Tools:** Git, GitHub, Arduino
+- **Quantum Computing:** Qiskit, basic quantum circuits
+
+### 🌱 Currently Learning
+- Quantum algorithms and applications
+- Object-oriented programming in C++
+- Robotics and embedded systems
+
+### 🔗 Connect
+- LinkedIn: [Add your LinkedIn URL]
